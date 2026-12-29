@@ -13,25 +13,41 @@
 ## Lugares
 - Ayuntamiento de Polaciones: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#ayuntamiento
 - Iglesia de San Sebastián: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#iglesia-de-san-sebastian
-- La Casona de Lombraña: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#la-casona-de-lombrana
-- Casa de La Cotera o del conde de Rábago: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#casa-de-la-cotera
+- La Casona de Lombraña o casa de La Cotera: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#la-casona-de-lombrana
+- Corral de los Lobos de Lombraña: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#corral-de-los-lobos
 - Menhires de Sejos: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#menhires-de-sejos
+- Embalse de La Cohilla y Peña Bejo: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#embalse-de-la-cohilla
+- Mirador de la Cruz de Cabezuela: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#mirador-de-la-cruz-de-cabezuela
+- Tresabuela y la casa del padre Rábago: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#tresabuela
+- Puente Pumar: casonas e iglesia de la Natividad: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#puente-pumar
+- Iglesia de San Mamés y San Cayetano: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#iglesia-de-san-mames
+- Casona de los Montes, en San Mamés: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#casona-de-los-montes
+- Iglesia de Nuestra Señora de la Sierra: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#iglesia-de-nuestra-senora-de-la-sierra
+- Rutas a pie: Los Pueblos de Polaciones: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#rutas-los-pueblos-de-polaciones
+- Peña Labra: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#pena-labra
+- Carnaval de los Zamarrones: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#carnaval-de-los-zamarrones
 
 ## Preguntas frecuentes
 ### ¿Dónde está Polaciones?
-En el extremo suroccidental de Cantabria, en la comarca Saja-Nansa, a unos 104 km de Santander.
+En el extremo suroccidental de Cantabria, en la comarca Saja-Nansa, a unos 104 km de Santander. Es un valle y un municipio, no un pueblo: su capital es Lombraña. El código postal es 39557.
 
 ### ¿Cuántos habitantes tiene Polaciones?
 El municipio tiene 209 habitantes a 1 de enero de 2026, según el INE (Instituto Nacional de Estadística). Lombraña, su capital, tenía 14 en 2024.
 
-### ¿Cuándo es la fiesta de Lombraña?
-San Sebastián se celebra el 20 de enero.
+### ¿Cuándo son las fiestas de Polaciones?
+Cada pueblo tiene la suya. La de Lombraña es San Sebastián, el 20 de enero. El Carnaval de los Zamarrones es el primer sábado después del miércoles de ceniza, y el Certamen de Rabel, el último sábado de agosto en Pejanda. Hay ferias de ganado el 2 de septiembre y el 14 de octubre. Confirma cada año las fechas con el Ayuntamiento.
+
+### ¿Cómo llegar a Polaciones?
+En coche, desde la costa, por la carretera CA-281: sube por Puentenansa y Tudanca y entra en el valle por Peña Bejo. Para Lombraña, toma el desvío en Puente Pumar. También se llega desde Liébana y Palencia por el puerto de Piedrasluengas. En invierno, mira antes el estado de las carreteras por la nieve.
+
+### ¿Qué ver en Polaciones?
+La Casona y la iglesia de San Sebastián en Lombraña, Tresabuela, las casonas de Puente Pumar, la iglesia de San Mamés, el embalse de La Cohilla y el mirador de la Cruz de Cabezuela. A los menhires de Sejos solo se llega andando.
+
+### ¿Qué rutas a pie hay en Polaciones?
+De la capital sale la circular de Lombraña, Tresabuela y Uznayo, de 10 km y unas tres horas. Hay otras dos circulares entre pueblos. La subida a los menhires de Sejos desde Uznayo tiene 14 km, y la de Peña Labra desde Tresabuela, unos 16 km.
 
 ### ¿Cómo se ve Polaciones en 3D?
-Entra en Polaciones 3D desde el navegador y pulsa «Entrar en el pueblo». Puedes andar por las calles, mirar alrededor, ver el pueblo desde el aire y elegir dónde bajar. Es gratis y no hay que instalar nada.
-
-### ¿Qué se puede visitar en el paseo virtual?
-Lombraña, la capital: el Ayuntamiento, el exterior de la iglesia de San Sebastián, La Casona y las calles del pueblo. Los demás pueblos del valle no están incluidos.
+Entra en Polaciones 3D desde el navegador y pulsa «Entrar en el pueblo». Recorres Lombraña, la capital: el Ayuntamiento, el exterior de la iglesia de San Sebastián, La Casona y las calles. Los demás pueblos del valle no están incluidos. Es gratis, no hay que instalar nada y el modelo sigue en construcción.
 
 ### ¿Es una web oficial?
-No. Es un proyecto personal hecho con datos abiertos. Las fachadas son una recreación orientativa. Para horarios y visitas, consulta con el Ayuntamiento.
+No. Es un proyecto personal hecho con datos abiertos. Las fachadas son una recreación orientativa. La web oficial del Ayuntamiento es www.ayuntamientopolaciones.es.

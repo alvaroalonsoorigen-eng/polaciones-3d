@@ -4,17 +4,17 @@
  "color": "#4a6b3f",
  "carpeta": "que-ver-en-polaciones",
  "titulo": "Qué ver en Polaciones (Cantabria): guía y paseo en 3D",
- "descripcion": "Qué ver en Polaciones, el valle más alto de Cantabria: Lombraña, la iglesia de San Sebastián, casa de La Cotera, menhires de Sejos y paseo en 3D.",
- "entradilla": "Polaciones es el valle más alto de Cantabria, en el curso alto del río Nansa. El paseo en 3D recorre Lombraña, el pueblo que es capital del municipio. Estos son sus lugares principales. Los que tienen enlace te dejan delante, en el paseo en 3D, desde el móvil o el ordenador.",
+ "descripcion": "Qué ver en Polaciones (Cantabria): Lombraña y su Casona, los menhires de Sejos, Tresabuela, La Cohilla, rutas, fiestas, cómo llegar y paseo en 3D.",
+ "entradilla": "Polaciones es un valle de montaña con una docena de pueblos, en la cabecera del río Nansa. No hay un pueblo que se llame así: la capital es Lombraña, y es la que se recorre en el paseo en 3D. Estos son los lugares principales del valle. Los que están en Lombraña y tienen enlace te dejan delante, en el paseo en 3D, desde el móvil o el ordenador.",
  "lugares": [
   {
    "id": "ayuntamiento",
    "h": "Ayuntamiento de Polaciones",
    "pos": "-10,21,0&yaw=-118&pitch=8",
-   "alt": "Ayuntamiento de Polaciones recreado en 3D",
+   "alt": "Ayuntamiento de Polaciones, en Lombraña, recreado en 3D",
    "tipo": "CityHall",
    "t": [
-    "Está en Lombraña, capital del municipio."
+    "Está en Lombraña y da servicio a todos los pueblos del valle. Su dirección es Lombraña 10 y su teléfono, el 942 729 009."
    ],
    "corto": "Ayuntamiento"
   },
@@ -22,74 +22,266 @@
    "id": "iglesia-de-san-sebastian",
    "h": "Iglesia de San Sebastián",
    "pos": "-46,-62,0&yaw=48&pitch=8",
-   "alt": "Iglesia de San Sebastián recreado en 3D",
+   "alt": "Iglesia de San Sebastián de Lombraña recreada en 3D",
    "tipo": "Church",
    "t": [
-    "Pequeña iglesia de Lombraña. Conserva en el ábside una ventana románica con arco de medio punto y capiteles rústicos. El resto es de los siglos XVI y XVII y el retablo, del XVIII."
+    "Es la iglesia de Lombraña, también llamada de la Santa Cruz. De su etapa románica quedan la ventana del ábside, con capiteles tallados, y restos en la espadaña, la pared alta que sostiene las campanas.",
+    "El edificio se rehízo en el siglo XVI y se reformó en 1736. Dentro hay un retablo del siglo XVIII. El paseo en 3D solo enseña el exterior."
    ],
    "corto": "San Sebastián"
   },
   {
    "id": "la-casona-de-lombrana",
-   "h": "La Casona de Lombraña",
+   "h": "La Casona de Lombraña o casa de La Cotera",
    "pos": "38,-9,0&yaw=-45&pitch=8",
-   "alt": "La Casona de Lombraña recreado en 3D",
-   "tipo": "TouristAttraction",
+   "alt": "La Casona de Lombraña recreada en 3D",
+   "tipo": "LandmarksOrHistoricalBuildings",
    "t": [
-    "Casa rural en el centro del pueblo."
+    "Casa palacio del siglo XVIII que perteneció a Domingo de Rábago, el conde de Rábago. Se reconoce por su fachada de sillares de arenisca de dos colores, alternados como en un tablero de damas. Sobre la puerta hay un relieve con un hombre armado entre dos cabezas.",
+    "Hoy es un alojamiento rural. El Ayuntamiento la presenta como Bien de Interés Cultural; Wikipedia, como Bien Inventariado de Cantabria desde 2004."
    ],
    "corto": "La Casona"
   },
   {
-   "id": "casa-de-la-cotera",
-   "h": "Casa de La Cotera o del conde de Rábago",
+   "id": "corral-de-los-lobos",
+   "h": "Corral de los Lobos de Lombraña",
    "pos": "",
-   "alt": "Casa de La Cotera o del conde de Rábago recreado en 3D",
+   "alt": "",
    "tipo": "LandmarksOrHistoricalBuildings",
    "t": [
-    "Casona del siglo XVIII en Lombraña, junto a la carretera a Tresabuela, con sillares de dos colores que recuerdan a un damero. Está en el Inventario General del Patrimonio Cultural de Cantabria desde 2004."
+    "Antigua trampa para lobos, a poca distancia de Lombraña, junto a la pista que va a Pejanda. Es un recinto de muros altos de piedra: se dejaba dentro una oveja como cebo, el lobo saltaba y ya no podía salir. Se ha rehabilitado hace poco."
    ],
-   "corto": "La Cotera"
+   "corto": "Corral de los Lobos"
   },
   {
    "id": "menhires-de-sejos",
    "h": "Menhires de Sejos",
    "pos": "",
-   "alt": "Menhires de Sejos recreado en 3D",
+   "alt": "",
    "tipo": "LandmarksOrHistoricalBuildings",
    "t": [
-    "Atestiguan la ocupación del valle en la Edad del Bronce."
+    "En el collado de Sejos, entre pastos de altura, hay cinco grandes losas de arenisca tumbadas que formaron un crómlech, un círculo de piedras de la Edad del Bronce. Dos llevan grabadas figuras humanas esquemáticas: son los ídolos de Sejos.",
+    "Según el Ayuntamiento, el conjunto es Bien de Interés Cultural, como zona arqueológica, desde 2013. Se llega a pie: desde Uznayo son 14 km entre ida y vuelta, con 690 m de desnivel. Los coches particulares no pueden subir."
    ],
    "corto": "Sejos"
+  },
+  {
+   "id": "embalse-de-la-cohilla",
+   "h": "Embalse de La Cohilla y Peña Bejo",
+   "pos": "",
+   "alt": "",
+   "tipo": "TouristAttraction",
+   "t": [
+    "La presa cierra el Nansa en la garganta de Peña Bejo, la entrada al valle desde Tudanca. Es de bóveda, mide 116 m de alto y se construyó entre 1943 y 1950 con proyecto del ingeniero Santiago Corral Pérez.",
+    "En las obras trabajaron también presos de destacamentos penales, que reducían así su condena."
+   ],
+   "corto": "La Cohilla"
+  },
+  {
+   "id": "mirador-de-la-cruz-de-cabezuela",
+   "h": "Mirador de la Cruz de Cabezuela",
+   "pos": "",
+   "alt": "",
+   "tipo": "TouristAttraction",
+   "t": [
+    "Está a más de 1.100 m, en el paso entre Polaciones y Liébana. Desde allí se ven el macizo oriental de los Picos de Europa, Peña Sagra y Peña Labra.",
+    "La escultura «El Encuentru», de Salvador G. Ceballos, muestra a un vecino de Polaciones y a otro de Liébana dándose la mano. Desde Salceda sube un sendero de 1,1 km."
+   ],
+   "corto": "Cruz de Cabezuela"
+  },
+  {
+   "id": "tresabuela",
+   "h": "Tresabuela y la casa del padre Rábago",
+   "pos": "",
+   "alt": "",
+   "tipo": "LandmarksOrHistoricalBuildings",
+   "t": [
+    "El pueblo está declarado Bien de Interés Cultural como sitio histórico, según el Ayuntamiento. Aquí nació Francisco de Rábago, jesuita y confesor del rey Fernando VI.",
+    "Junto a su casa familiar está la iglesia barroca de San Ignacio de Loyola. Se llega por la carretera que pasa por Puente Pumar y Lombraña."
+   ],
+   "corto": "Tresabuela"
+  },
+  {
+   "id": "puente-pumar",
+   "h": "Puente Pumar: casonas e iglesia de la Natividad",
+   "pos": "",
+   "alt": "",
+   "tipo": "LandmarksOrHistoricalBuildings",
+   "t": [
+    "Reúne varias casonas del siglo XVIII: las dos de los Coroneles, con balcones de púlpito, y la del Arzobispo, con tres arcos en la planta baja.",
+    "La iglesia de Nuestra Señora de la Natividad se levantó entre 1764 y 1781 sobre una ermita medieval, con el dinero que envió desde América Pedro de Terán, vecino emigrado."
+   ],
+   "corto": "Puente Pumar"
+  },
+  {
+   "id": "iglesia-de-san-mames",
+   "h": "Iglesia de San Mamés y San Cayetano",
+   "pos": "",
+   "alt": "",
+   "tipo": "Church",
+   "t": [
+    "Está en el pueblo de San Mamés. Se rehízo en 1798 con dinero de Antonio de Terán, enriquecido en México. Tiene cúpula, una espadaña a la que se sube por una escalera de caracol y un reloj de sol de ese mismo año.",
+    "Corría riesgo de desplome por el deslizamiento del terreno. La Fundación Botín la restauró entre junio de 2009 y junio de 2010."
+   ],
+   "corto": "San Mamés"
+  },
+  {
+   "id": "casona-de-los-montes",
+   "h": "Casona de los Montes, en San Mamés",
+   "pos": "",
+   "alt": "",
+   "tipo": "LandmarksOrHistoricalBuildings",
+   "t": [
+    "Casona del siglo XVIII con dos balcones de hierro y, entre ellos, un gran escudo con dos leones. Miguel de Unamuno lo vio a la luz de la luna y escribió que era el más hermoso que había visto."
+   ],
+   "corto": "Casona de los Montes"
+  },
+  {
+   "id": "iglesia-de-nuestra-senora-de-la-sierra",
+   "h": "Iglesia de Nuestra Señora de la Sierra",
+   "pos": "",
+   "alt": "",
+   "tipo": "Church",
+   "t": [
+    "Se alza entre Salceda, Cotillos y Santa Eulalia. Es de origen medieval y se reconstruyó en el siglo XVIII. Conserva elementos góticos y un retablo barroco."
+   ],
+   "corto": "La Sierra"
+  },
+  {
+   "id": "rutas-los-pueblos-de-polaciones",
+   "h": "Rutas a pie: Los Pueblos de Polaciones",
+   "pos": "",
+   "alt": "",
+   "tipo": "TouristAttraction",
+   "t": [
+    "Son tres recorridos circulares de Naturea Cantabria que enlazan los pueblos del valle. El que sale de Lombraña pasa por Tresabuela y Uznayo: 10 km, 390 m de desnivel y unas tres horas.",
+    "Los otros dos salen de La Laguna (9,5 km, por San Mamés) y de Pejanda (12,7 km, por Belmonte, Cotillos y Santa Eulalia)."
+   ],
+   "corto": "Rutas"
+  },
+  {
+   "id": "pena-labra",
+   "h": "Peña Labra",
+   "pos": "",
+   "alt": "",
+   "tipo": "TouristAttraction",
+   "t": [
+    "Es una de las cumbres que cierran el valle y pasa de los 2.000 m. Desde Tresabuela son unos 16 km entre ida y vuelta, con cerca de 1.000 m de desnivel: una ruta de alta montaña exigente."
+   ],
+   "corto": "Peña Labra"
+  },
+  {
+   "id": "carnaval-de-los-zamarrones",
+   "h": "Carnaval de los Zamarrones",
+   "pos": "",
+   "alt": "",
+   "tipo": "",
+   "t": [
+    "Se celebra el primer sábado después del miércoles de ceniza y recorre los pueblos del valle. Los zamarrones blancos van delante, vestidos de gala; los negros, tiznados y con ropa vieja, cantan en verso lo que ha pasado en el valle durante el año.",
+    "Fue desapareciendo a partir de 1956 y se ha recuperado."
+   ],
+   "corto": "Zamarrones"
   }
  ],
  "preguntas": [
   [
    "¿Dónde está Polaciones?",
-   "En el extremo suroccidental de Cantabria, en la comarca Saja-Nansa, a unos 104 km de Santander."
+   "En el extremo suroccidental de Cantabria, en la comarca Saja-Nansa, a unos 104 km de Santander. Es un valle y un municipio, no un pueblo: su capital es Lombraña. El código postal es 39557."
   ],
   [
    "¿Cuántos habitantes tiene Polaciones?",
    "El municipio tiene 209 habitantes a 1 de enero de 2026, según el INE (Instituto Nacional de Estadística). Lombraña, su capital, tenía 14 en 2024."
   ],
   [
-   "¿Cuándo es la fiesta de Lombraña?",
-   "San Sebastián se celebra el 20 de enero."
+   "¿Cuándo son las fiestas de Polaciones?",
+   "Cada pueblo tiene la suya. La de Lombraña es San Sebastián, el 20 de enero. El Carnaval de los Zamarrones es el primer sábado después del miércoles de ceniza, y el Certamen de Rabel, el último sábado de agosto en Pejanda. Hay ferias de ganado el 2 de septiembre y el 14 de octubre. Confirma cada año las fechas con el Ayuntamiento."
+  ],
+  [
+   "¿Cómo llegar a Polaciones?",
+   "En coche, desde la costa, por la carretera CA-281: sube por Puentenansa y Tudanca y entra en el valle por Peña Bejo. Para Lombraña, toma el desvío en Puente Pumar. También se llega desde Liébana y Palencia por el puerto de Piedrasluengas. En invierno, mira antes el estado de las carreteras por la nieve."
+  ],
+  [
+   "¿Qué ver en Polaciones?",
+   "La Casona y la iglesia de San Sebastián en Lombraña, Tresabuela, las casonas de Puente Pumar, la iglesia de San Mamés, el embalse de La Cohilla y el mirador de la Cruz de Cabezuela. A los menhires de Sejos solo se llega andando."
+  ],
+  [
+   "¿Qué rutas a pie hay en Polaciones?",
+   "De la capital sale la circular de Lombraña, Tresabuela y Uznayo, de 10 km y unas tres horas. Hay otras dos circulares entre pueblos. La subida a los menhires de Sejos desde Uznayo tiene 14 km, y la de Peña Labra desde Tresabuela, unos 16 km."
   ],
   [
    "¿Cómo se ve Polaciones en 3D?",
-   "Entra en Polaciones 3D desde el navegador y pulsa «Entrar en el pueblo». Puedes andar por las calles, mirar alrededor, ver el pueblo desde el aire y elegir dónde bajar. Es gratis y no hay que instalar nada."
-  ],
-  [
-   "¿Qué se puede visitar en el paseo virtual?",
-   "Lombraña, la capital: el Ayuntamiento, el exterior de la iglesia de San Sebastián, La Casona y las calles del pueblo. Los demás pueblos del valle no están incluidos."
+   "Entra en Polaciones 3D desde el navegador y pulsa «Entrar en el pueblo». Recorres Lombraña, la capital: el Ayuntamiento, el exterior de la iglesia de San Sebastián, La Casona y las calles. Los demás pueblos del valle no están incluidos. Es gratis, no hay que instalar nada y el modelo sigue en construcción."
   ],
   [
    "¿Es una web oficial?",
-   "No. Es un proyecto personal hecho con datos abiertos. Las fachadas son una recreación orientativa. Para horarios y visitas, consulta con el Ayuntamiento."
+   "No. Es un proyecto personal hecho con datos abiertos. Las fachadas son una recreación orientativa. La web oficial del Ayuntamiento es www.ayuntamientopolaciones.es."
   ]
  ],
  "fuentes": [
+  [
+   "Ayuntamiento de Polaciones: Lombraña",
+   "https://www.ayuntamientopolaciones.es/municipio/lombrana/"
+  ],
+  [
+   "Ayuntamiento de Polaciones: pueblos del valle",
+   "https://www.ayuntamientopolaciones.es/municipio/"
+  ],
+  [
+   "Ayuntamiento de Polaciones: iglesia de San Sebastián",
+   "https://www.ayuntamientopolaciones.es/turismo/lugares-de-interes/iglesia-de-san-sebastian-en-lombrana/"
+  ],
+  [
+   "Ayuntamiento de Polaciones: arquitectura civil",
+   "https://www.ayuntamientopolaciones.es/turismo/arquitectura-civil/"
+  ],
+  [
+   "Ayuntamiento de Polaciones: Corral de los Lobos",
+   "https://www.ayuntamientopolaciones.es/turismo/lugares-de-interes/corral-de-lobos-lombrana/"
+  ],
+  [
+   "Ayuntamiento de Polaciones: menhires de Sejos",
+   "https://www.ayuntamientopolaciones.es/turismo/lugares-de-interes/menhires-de-sejos/"
+  ],
+  [
+   "Ayuntamiento de Polaciones: embalse de La Cohilla",
+   "https://www.ayuntamientopolaciones.es/turismo/lugares-de-interes/embalse-de-la-cohilla/"
+  ],
+  [
+   "Ayuntamiento de Polaciones: mirador de la Cruz de Cabezuela",
+   "https://www.ayuntamientopolaciones.es/turismo/lugares-de-interes/mirador-de-la-cruz-de-cabezuela/"
+  ],
+  [
+   "Ayuntamiento de Polaciones: Tresabuela",
+   "https://www.ayuntamientopolaciones.es/municipio/tresabuela/"
+  ],
+  [
+   "Ayuntamiento de Polaciones: iglesia de la Natividad de Puente Pumar",
+   "https://www.ayuntamientopolaciones.es/turismo/lugares-de-interes/iglesia-de-nuestra-senora-de-la-natividad/"
+  ],
+  [
+   "Ayuntamiento de Polaciones: iglesia de San Mamés y San Cayetano",
+   "https://www.ayuntamientopolaciones.es/turismo/lugares-de-interes/iglesia-de-san-mames-y-san-cayetano/"
+  ],
+  [
+   "Ayuntamiento de Polaciones: fiestas, ferias y tradiciones",
+   "https://www.ayuntamientopolaciones.es/turismo/fiestas-y-ferias/"
+  ],
+  [
+   "Ayuntamiento de Polaciones: rutas de senderismo",
+   "https://www.ayuntamientopolaciones.es/rutas-senderismo/"
+  ],
+  [
+   "Naturea Cantabria: Los Pueblos de Polaciones, etapa 3",
+   "https://natureacantabria.com/rutas-autoguiadas/pueblos-polaciones-etapa3/"
+  ],
+  [
+   "Fundación Botín: restauración de la iglesia de San Mamés",
+   "https://www.fundacionbotin.org/89dguuytdfr276ed_uploads/DESARROLLO%20RURAL/noticias%20drural/08-10-2010Iglesia_San_Mames_Restaurada.pdf"
+  ],
+  [
+   "INE: población por municipio, 1 de enero de 2026",
+   "https://www.ine.es/jaxiT3/Tabla.htm?t=2893"
+  ],
   [
    "Wikipedia: Polaciones",
    "https://es.wikipedia.org/wiki/Polaciones"
@@ -97,10 +289,6 @@
   [
    "Wikipedia: Lombraña",
    "https://es.wikipedia.org/wiki/Lombra%C3%B1a"
-  ],
-  [
-   "INE: población por municipio, 1 de enero de 2026",
-   "https://www.ine.es/jaxiT3/Tabla.htm?t=2893"
   ]
  ],
  "geo": [
@@ -110,16 +298,17 @@
  "region": "Cantabria",
  "mismo": [
   "https://es.wikipedia.org/wiki/Polaciones",
-  "https://www.wikidata.org/wiki/Q1649404"
+  "https://www.wikidata.org/wiki/Q1649404",
+  "https://www.ayuntamientopolaciones.es/"
  ],
  "datos": [
   [
-   "Habitantes",
+   "Habitantes del municipio",
    "209"
   ],
   [
    "Altitud de Lombraña",
-   "900 m"
+   "911 m"
   ],
   [
    "Fiesta de Lombraña",
@@ -143,15 +332,19 @@
  },
  "proyecto": {
   "id": "polaciones-en-3d",
-  "h": "Polaciones en 3D: así es el paseo virtual",
+  "h": "Polaciones en 3D: así es el paseo virtual por Lombraña",
   "t": [
-   "Polaciones 3D es un paseo virtual gratuito por Polaciones (Cantabria). Se recorre a pie, a la altura de los ojos, o se ve desde el aire, en el navegador del móvil o del ordenador y sin instalar nada.",
-   "Las plantas de los edificios son las del Catastro, y las alturas y el relieve salen del Instituto Geográfico Nacional. Es una primera versión: las fachadas son orientativas y se irán detallando."
+   "Polaciones 3D es un paseo virtual gratuito por Lombraña, la capital del valle de Polaciones (Cantabria). Se recorre a pie, a la altura de los ojos, o se ve desde el aire, en el navegador del móvil o del ordenador y sin instalar nada.",
+   "El modelo sigue en construcción. Las plantas de los edificios son las del Catastro, y las alturas y el relieve salen del Instituto Geográfico Nacional, pero las fachadas todavía son orientativas. Los demás pueblos del valle y los menhires de Sejos no están en el paseo."
   ],
   "ficha": [
    [
     "Qué es",
-    "Recreación en 3D del pueblo, para recorrer a pie"
+    "Recreación en 3D de Lombraña, para recorrer a pie"
+   ],
+   [
+    "Estado",
+    "En construcción"
    ],
    [
     "Precio",
@@ -176,9 +369,9 @@
   ]
  },
  "seo": {
-  "titulo": "Polaciones en 3D: paseo virtual por el pueblo (Cantabria)",
-  "h1": "Polaciones en 3D: un paseo virtual por el pueblo, en Cantabria",
-  "descripcion": "Polaciones en 3D: pasea por Lombraña, capital del valle más alto de Cantabria, desde el móvil o el ordenador. Gratis y sin instalar nada.",
+  "titulo": "Polaciones en 3D: paseo virtual por Lombraña (Cantabria)",
+  "h1": "Polaciones en 3D: un paseo virtual por Lombraña, en Cantabria",
+  "descripcion": "Polaciones en 3D: pasea por Lombraña, la capital de este valle de Cantabria, desde el móvil o el ordenador. Gratis, sin instalar y en construcción.",
   "publicado": "2026-12-29"
  }
 }
