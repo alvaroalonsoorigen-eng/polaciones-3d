@@ -1,0 +1,184 @@
+{
+ "nombre": "Polaciones",
+ "clave": "polaciones-3d",
+ "color": "#4a6b3f",
+ "carpeta": "que-ver-en-polaciones",
+ "titulo": "Qué ver en Polaciones (Cantabria): guía y paseo en 3D",
+ "descripcion": "Qué ver en Polaciones, el valle más alto de Cantabria: Lombraña, la iglesia de San Sebastián, casa de La Cotera, menhires de Sejos y paseo en 3D.",
+ "entradilla": "Polaciones es el valle más alto de Cantabria, en el curso alto del río Nansa. El paseo en 3D recorre Lombraña, el pueblo que es capital del municipio. Estos son sus lugares principales. Los que tienen enlace te dejan delante, en el paseo en 3D, desde el móvil o el ordenador.",
+ "lugares": [
+  {
+   "id": "ayuntamiento",
+   "h": "Ayuntamiento de Polaciones",
+   "pos": "-10,21,0&yaw=-118&pitch=8",
+   "alt": "Ayuntamiento de Polaciones recreado en 3D",
+   "tipo": "CityHall",
+   "t": [
+    "Está en Lombraña, capital del municipio."
+   ],
+   "corto": "Ayuntamiento"
+  },
+  {
+   "id": "iglesia-de-san-sebastian",
+   "h": "Iglesia de San Sebastián",
+   "pos": "-46,-62,0&yaw=48&pitch=8",
+   "alt": "Iglesia de San Sebastián recreado en 3D",
+   "tipo": "Church",
+   "t": [
+    "Pequeña iglesia de Lombraña. Conserva en el ábside una ventana románica con arco de medio punto y capiteles rústicos. El resto es de los siglos XVI y XVII y el retablo, del XVIII."
+   ],
+   "corto": "San Sebastián"
+  },
+  {
+   "id": "la-casona-de-lombrana",
+   "h": "La Casona de Lombraña",
+   "pos": "38,-9,0&yaw=-45&pitch=8",
+   "alt": "La Casona de Lombraña recreado en 3D",
+   "tipo": "TouristAttraction",
+   "t": [
+    "Casa rural en el centro del pueblo."
+   ],
+   "corto": "La Casona"
+  },
+  {
+   "id": "casa-de-la-cotera",
+   "h": "Casa de La Cotera o del conde de Rábago",
+   "pos": "",
+   "alt": "Casa de La Cotera o del conde de Rábago recreado en 3D",
+   "tipo": "LandmarksOrHistoricalBuildings",
+   "t": [
+    "Casona del siglo XVIII en Lombraña, junto a la carretera a Tresabuela, con sillares de dos colores que recuerdan a un damero. Está en el Inventario General del Patrimonio Cultural de Cantabria desde 2004."
+   ],
+   "corto": "La Cotera"
+  },
+  {
+   "id": "menhires-de-sejos",
+   "h": "Menhires de Sejos",
+   "pos": "",
+   "alt": "Menhires de Sejos recreado en 3D",
+   "tipo": "LandmarksOrHistoricalBuildings",
+   "t": [
+    "Atestiguan la ocupación del valle en la Edad del Bronce."
+   ],
+   "corto": "Sejos"
+  }
+ ],
+ "preguntas": [
+  [
+   "¿Dónde está Polaciones?",
+   "En el extremo suroccidental de Cantabria, en la comarca Saja-Nansa, a unos 104 km de Santander."
+  ],
+  [
+   "¿Cuántos habitantes tiene Polaciones?",
+   "El municipio tiene 209 habitantes a 1 de enero de 2026, según el INE (Instituto Nacional de Estadística). Lombraña, su capital, tenía 14 en 2024."
+  ],
+  [
+   "¿Cuándo es la fiesta de Lombraña?",
+   "San Sebastián se celebra el 20 de enero."
+  ],
+  [
+   "¿Cómo se ve Polaciones en 3D?",
+   "Entra en Polaciones 3D desde el navegador y pulsa «Entrar en el pueblo». Puedes andar por las calles, mirar alrededor, ver el pueblo desde el aire y elegir dónde bajar. Es gratis y no hay que instalar nada."
+  ],
+  [
+   "¿Qué se puede visitar en el paseo virtual?",
+   "Lombraña, la capital: el Ayuntamiento, el exterior de la iglesia de San Sebastián, La Casona y las calles del pueblo. Los demás pueblos del valle no están incluidos."
+  ],
+  [
+   "¿Es una web oficial?",
+   "No. Es un proyecto personal hecho con datos abiertos. Las fachadas son una recreación orientativa. Para horarios y visitas, consulta con el Ayuntamiento."
+  ]
+ ],
+ "fuentes": [
+  [
+   "Wikipedia: Polaciones",
+   "https://es.wikipedia.org/wiki/Polaciones"
+  ],
+  [
+   "Wikipedia: Lombraña",
+   "https://es.wikipedia.org/wiki/Lombra%C3%B1a"
+  ],
+  [
+   "INE: población por municipio, 1 de enero de 2026",
+   "https://www.ine.es/jaxiT3/Tabla.htm?t=2893"
+  ]
+ ],
+ "geo": [
+  43.1007,
+  -4.4143
+ ],
+ "region": "Cantabria",
+ "mismo": [
+  "https://es.wikipedia.org/wiki/Polaciones",
+  "https://www.wikidata.org/wiki/Q1649404"
+ ],
+ "datos": [
+  [
+   "Habitantes",
+   "209"
+  ],
+  [
+   "Altitud de Lombraña",
+   "900 m"
+  ],
+  [
+   "Fiesta de Lombraña",
+   "20 de enero"
+  ],
+  [
+   "Desde Santander",
+   "104 km"
+  ]
+ ],
+ "comarca": "Saja-Nansa, Cantabria",
+ "autor": {
+  "@type": "Person",
+  "@id": "https://alvaroalonsoorigen-eng.github.io/#alvaro-alonso",
+  "name": "Álvaro Alonso Candial",
+  "url": "https://www.linkedin.com/in/alvaroalonso227",
+  "sameAs": [
+   "https://www.linkedin.com/in/alvaroalonso227",
+   "https://github.com/alvaroalonsoorigen-eng"
+  ]
+ },
+ "proyecto": {
+  "id": "polaciones-en-3d",
+  "h": "Polaciones en 3D: así es el paseo virtual",
+  "t": [
+   "Polaciones 3D es un paseo virtual gratuito por Polaciones (Cantabria). Se recorre a pie, a la altura de los ojos, o se ve desde el aire, en el navegador del móvil o del ordenador y sin instalar nada.",
+   "Las plantas de los edificios son las del Catastro, y las alturas y el relieve salen del Instituto Geográfico Nacional. Es una primera versión: las fachadas son orientativas y se irán detallando."
+  ],
+  "ficha": [
+   [
+    "Qué es",
+    "Recreación en 3D del pueblo, para recorrer a pie"
+   ],
+   [
+    "Precio",
+    "Gratis, sin registro"
+   ],
+   [
+    "Funciona en",
+    "Navegador de móvil, tableta y ordenador"
+   ],
+   [
+    "Publicado",
+    "29 de diciembre de 2026"
+   ],
+   [
+    "Autor",
+    "Álvaro Alonso Candial"
+   ],
+   [
+    "Datos",
+    "Catastro, Instituto Geográfico Nacional y OpenStreetMap"
+   ]
+  ]
+ },
+ "seo": {
+  "titulo": "Polaciones en 3D: paseo virtual por el pueblo (Cantabria)",
+  "h1": "Polaciones en 3D: un paseo virtual por el pueblo, en Cantabria",
+  "descripcion": "Polaciones en 3D: pasea por Lombraña, capital del valle más alto de Cantabria, desde el móvil o el ordenador. Gratis y sin instalar nada.",
+  "publicado": "2026-12-29"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "nombre": "Polaciones",
+  "casco": {
+    "sur": 43.0959,
+    "norte": 43.1055,
+    "oeste": -4.4208,
+    "este": -4.4078
+  },
+  "entorno": {
+    "sur": 43.0647,
+    "norte": 43.1367,
+    "oeste": -4.4623,
+    "este": -4.3663
+  },
+  "origen": {
+    "lat": 43.1007,
+    "lon": -4.4143
+  }
+}
