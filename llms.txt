@@ -3,7 +3,7 @@
 > Paseo virtual gratuito en 3D por Polaciones (Saja-Nansa, Cantabria, España). Se recorre a pie o se ve desde el aire, en el navegador del móvil o del ordenador, sin instalar nada.
 
 - Autor: Álvaro Alonso Candial. Proyecto personal, no oficial.
-- Publicado: 29 de diciembre de 2026. Última revisión: 29 de diciembre de 2026.
+- Publicado: 29 de diciembre de 2026. Última revisión: 30 de diciembre de 2026.
 - Datos: Catastro, Instituto Geográfico Nacional y OpenStreetMap. Las fachadas son orientativas.
 
 ## Páginas
@@ -26,6 +26,7 @@
 - Rutas a pie: Los Pueblos de Polaciones: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#rutas-los-pueblos-de-polaciones
 - Peña Labra: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#pena-labra
 - Carnaval de los Zamarrones: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#carnaval-de-los-zamarrones
+- El sello de Polaciones en 1876: https://alvaroalonsoorigen-eng.github.io/polaciones-3d/que-ver-en-polaciones/#sello-y-escudo
 
 ## Preguntas frecuentes
 ### ¿Dónde está Polaciones?
@@ -48,6 +49,9 @@ De la capital sale la circular de Lombraña, Tresabuela y Uznayo, de 10 km y una
 
 ### ¿Cómo se ve Polaciones en 3D?
 Entra en Polaciones 3D desde el navegador y pulsa «Entrar en el pueblo». Recorres Lombraña, la capital: el Ayuntamiento, el exterior de la iglesia de San Sebastián, La Casona y las calles. Los demás pueblos del valle no están incluidos. Es gratis, no hay que instalar nada y el modelo sigue en construcción.
+
+### ¿Tiene Polaciones escudo o bandera?
+El Ayuntamiento usa un escudo, pero no hemos encontrado su aprobación oficial. Tampoco hemos encontrado ninguna bandera. Sí se conserva su sello de 1876, con el escudo real, en el Archivo Histórico Nacional.
 
 ### ¿Es una web oficial?
 No. Es un proyecto personal hecho con datos abiertos. Las fachadas son una recreación orientativa. La web oficial del Ayuntamiento es www.ayuntamientopolaciones.es.
