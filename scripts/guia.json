@@ -181,6 +181,63 @@
     "Fue desapareciendo a partir de 1956 y se ha recuperado."
    ],
    "corto": "Zamarrones"
+  },
+  {
+   "h": "El sello de Polaciones en 1876",
+   "corto": "Sello",
+   "t": [
+    "El 2 de noviembre de 1876 la Alcaldía envió a Madrid una muestra de su sello. Escribió que la figura era «El escudo real» y que se usaba desde hacía «Beinte y dos años», sin que hubiera habido otro. Sería, por tanto, de hacia 1854. La hoja se conserva en el Archivo Histórico Nacional."
+   ],
+   "notas": [
+    [
+     "Qué se ve en el original",
+     "Se lee entero: «Alcaldía Constitucional de Polaciones», con la segunda palabra abreviada. Lleva corona real y un escudo ovalado con castillos y leones."
+    ],
+    [
+     "Qué es interpretación",
+     "Las tres flores de lis, la granada de la punta y los adornos laterales, que están muy gastados. Cada letra está donde aparece en la impronta."
+    ],
+    [
+     "¿Y la bandera?",
+     "No hemos encontrado ninguna bandera de Polaciones, ni oficial ni antigua."
+    ]
+   ],
+   "telas": {
+    "id": "escudo-actual",
+    "h": "El escudo que usa hoy",
+    "t": [
+     "Es el que el Ayuntamiento lleva en su web. Tiene cinco piedras hincadas, una mitra con sombrero de obispo y un carro, bajo la corona real.",
+     "No hemos encontrado su aprobación oficial ni un texto que explique sus figuras. Que no aparezca no demuestra que no exista."
+    ],
+    "figuras": [
+     [
+      "escudo-de-polaciones",
+      "Escudo de Polaciones",
+      "Escudo en uso",
+      "Dibujo de Erlenmeyer, CC BY-SA 4.0"
+     ]
+    ]
+   },
+   "id": "sello-y-escudo",
+   "pos": "",
+   "alt": "",
+   "tipo": "",
+   "figuras": [
+    [
+     "trazado-1876",
+     1022,
+     "Trazado de la tinta del sello de 1876",
+     "La tinta de 1876",
+     "Trazado del original"
+    ],
+    [
+     "sello-1876",
+     1029,
+     "Interpretación digital del sello de Polaciones de 1876",
+     "El sello redibujado",
+     "Interpretación digital"
+    ]
+   ]
   }
  ],
  "preguntas": [
@@ -211,6 +268,10 @@
   [
    "¿Cómo se ve Polaciones en 3D?",
    "Entra en Polaciones 3D desde el navegador y pulsa «Entrar en el pueblo». Recorres Lombraña, la capital: el Ayuntamiento, el exterior de la iglesia de San Sebastián, La Casona y las calles. Los demás pueblos del valle no están incluidos. Es gratis, no hay que instalar nada y el modelo sigue en construcción."
+  ],
+  [
+   "¿Tiene Polaciones escudo o bandera?",
+   "El Ayuntamiento usa un escudo, pero no hemos encontrado su aprobación oficial. Tampoco hemos encontrado ninguna bandera. Sí se conserva su sello de 1876, con el escudo real, en el Archivo Histórico Nacional."
   ],
   [
    "¿Es una web oficial?",
@@ -289,6 +350,18 @@
   [
    "Wikipedia: Lombraña",
    "https://es.wikipedia.org/wiki/Lombra%C3%B1a"
+  ],
+  [
+   "Archivo Histórico Nacional (Ministerio de Cultura): sello de la Alcaldía de Polaciones, 1876, SIGIL-TINTA_SANTANDER,15,N.51",
+   "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4535392"
+  ],
+  [
+   "Ayuntamiento de Polaciones: escudo en uso",
+   "https://www.ayuntamientopolaciones.es/"
+  ],
+  [
+   "Dibujo del escudo de Polaciones, de Erlenmeyer, Wikimedia Commons, CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:Escudo_de_Polaciones_(Cantabria).svg"
   ]
  ],
  "geo": [

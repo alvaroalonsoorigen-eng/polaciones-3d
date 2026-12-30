@@ -6,3 +6,6 @@ __pycache__/
 *.tsbuildinfo
 versiones/
 Polaciones 3D.html
+
+documentos/escudo/*web-municipal*
+documentos/escudo/logotipo-*
