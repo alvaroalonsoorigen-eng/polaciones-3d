@@ -13,6 +13,7 @@ import { cargarCelda, cargarZona, malla, type Lejania, type Pieza, type Pueblo }
 import { Jugador } from './Jugador';
 import { comunes as mataComun, Matas } from './verde/Matas';
 
+const AyuntamientoPanos = lazy(() => import('./AyuntamientoPanos').then((m) => ({ default: m.AyuntamientoPanos })));
 const Efectos = lazy(() => import('./Efectos').then((m) => ({ default: m.Efectos })));
 const FINO = 32, LADO = 96;
 
@@ -230,6 +231,7 @@ export function Mundo({ datos, mats, pueblo }: { datos: Datos; mats: Materiales;
       <Arboles lista={arboles} suelo={suelo} />
       <Matas lista={pueblo.matas} suelo={suelo} traduce={mataComun} />
       {yerba && <Matas lista={yerba} suelo={suelo} traduce={mataComun} />}
+      <Suspense><AyuntamientoPanos /></Suspense>
       <AltaDefinicion datos={datos} />
       <Calidad />
       <Recupera />

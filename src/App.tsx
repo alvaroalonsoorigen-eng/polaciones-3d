@@ -290,6 +290,7 @@ function Creditos({ texto }: { texto: string }) {
         <p>{texto}</p>
         <p>Hecho a partir de <a href="https://github.com/noentiendox/pueblo-3d" target="_blank" rel="noopener">pueblo-3d de noentiendox</a>, licencia PolyForm Noncommercial 1.0.0 (sin uso comercial).</p>
         <p>Texturas y cielo: Poly Haven (CC0). {PUEBLO.creditoEscudo}</p>
+        <p>Bandera de Cantabria del Ayuntamiento: Miguillen, Wikimedia Commons (CC BY-SA 2.5).</p>
         <p>Las fachadas son una recreación orientativa: algunos detalles están estimados.</p>
       </div>}
     </div>

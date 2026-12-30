@@ -17,9 +17,9 @@ export const PUEBLO: {
   nombre: 'Polaciones', clave: 'polaciones', sub: 'Lombraña, Cantabria', escudo: 'Escudo de Polaciones', creditoEscudo: 'Escudo de Polaciones: Wikimedia Commons, CC BY-SA 4.0.',
   guia: './que-ver-en-polaciones/',
   saltos: 'el Ayuntamiento, la iglesia y las casas de Lombraña',
-  inicio: { x: -10, z: 21, yaw: -118, pitch: 8 },
+  inicio: { x: 0.2, z: 11.5, yaw: -155, pitch: 9 },
   lugares: [
-    { nombre: 'Ayuntamiento', que: 'Lombraña, capital del valle', x: -10, z: 21, yaw: -118, pitch: 8 },
+    { nombre: 'Ayuntamiento', que: 'Lombraña, capital del valle', x: 0.2, z: 11.5, yaw: -155, pitch: 9 },
     { nombre: 'Iglesia de San Sebastián', que: 'Con una ventana románica', x: -46, z: -62, yaw: 48, pitch: 8 },
     { nombre: 'La Casona de Lombraña', que: 'En el centro del pueblo', x: 38, z: -9, yaw: -45, pitch: 8 },
     { nombre: 'El Corral de Lombraña', que: 'Restaurante', x: 57, z: 3, yaw: -42, pitch: 6 },
