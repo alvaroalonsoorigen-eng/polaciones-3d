@@ -18,7 +18,7 @@ const sin = (l: Fila[], plaza: Fila[]) => l.filter((a) => !plaza.some(([x, z]) =
 export const deLetux = (l: Fila[], plaza = PLAZA_L): Arbol[] => [...plaza.map(([x, z]): Arbol => ({ x, z, r: 1.7, h: 3.9, porte: 'podado' })), ...sin(l, plaza).map(([x, z, r, t, h]) => ({ x, z, r, h: h || r * 2.2, porte: LETUX[t][0] }) satisfies Arbol)];
 
 /** Moyuela: [x, z, radio, especie, altura en metros (falta en 135), tono de la copa (0 a 3)]. Sin altura, la que daba el modelo de antes para ese radio. */
-const MOYUELA: Regla[] = [['frutal', 1.8], ['generico', 2.7], ['chopo', 7.5], ['cipres', 7.2], ['encina', 2.8], ['arbusto', 1], ['chopo', 7.4], ['frutal', 2.6]], TONO_M: [number, number, number][] = [nada, [1.02, 1.08, 1.32], [0.76, 0.82, 0.86], [1.14, 1.04, 0.8]];
+const MOYUELA: Regla[] = [['frutal', 1.8], ['generico', 2.7], ['chopo', 7.5], ['cipres', 7.2], ['encina', 2.8], ['arbusto', 1], ['chopo', 7.4], ['frutal', 2.6], ['abeto', 3.7]], TONO_M: [number, number, number][] = [nada, [1.02, 1.08, 1.32], [0.76, 0.82, 0.86], [1.14, 1.04, 0.8]];
 export const deMoyuela = (l: Fila[]): Arbol[] => l.map(([x, z, r, t, h, c]) => ({ x, z, r, h: h || r * MOYUELA[t][1]!, porte: MOYUELA[t][0], tono: TONO_M[c ?? 0] }));
 
 /** Huerta: [x, z, talla, especie, factor de altura (no metros; falta en casi todos)]. Se convierte con el radio y la altura que tenía cada modelo de antes: [porte, radio por talla, tono, altura por talla]. */

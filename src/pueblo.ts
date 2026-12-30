@@ -21,10 +21,11 @@ export const PUEBLO: {
   lugares: [
     { nombre: 'Ayuntamiento', que: 'Lombraña, capital del valle', x: 0.2, z: 11.5, yaw: -155, pitch: 9 },
     { nombre: 'Iglesia de San Sebastián', que: 'Con una ventana románica', x: -46, z: -62, yaw: 48, pitch: 8 },
-    { nombre: 'La Casona de Lombraña', que: 'En el centro del pueblo', x: 38, z: -9, yaw: -45, pitch: 8 },
+    { nombre: 'La Casona de Lombraña', que: 'En el centro del pueblo', x: 46.5, z: -17.5, yaw: -55, pitch: 12 },
+    { nombre: 'Corral de los Lobos', que: 'Antigua trampa para lobos', x: -167, z: -423, yaw: 42, pitch: 8 },
     { nombre: 'El Corral de Lombraña', que: 'Restaurante', x: 57, z: 3, yaw: -42, pitch: 6 },
   ],
-  fino: { calles: /^$/, puntos: [[-10, 21], [-46, -62], [38, -9], [57, 3]] },
+  fino: { calles: /^$/, puntos: [[-10, 21], [-46, -62], [46.5, -17.5], [57, 3], [-167, -423]] },
   firmes: [],
   aceras: [],
 };

@@ -33,7 +33,7 @@
   {
    "id": "la-casona-de-lombrana",
    "h": "La Casona de Lombraña o casa de La Cotera",
-   "pos": "38,-9,0&yaw=-45&pitch=8",
+   "pos": "46.5,-17.5,0&yaw=-55&pitch=12",
    "alt": "La Casona de Lombraña recreada en 3D",
    "tipo": "LandmarksOrHistoricalBuildings",
    "t": [
@@ -45,8 +45,8 @@
   {
    "id": "corral-de-los-lobos",
    "h": "Corral de los Lobos de Lombraña",
-   "pos": "",
-   "alt": "",
+   "pos": "-167,-423,0&yaw=42&pitch=8",
+   "alt": "Corral de los Lobos en 3D: recinto de piedra con cerca de madera, en el monte sobre Lombraña",
    "tipo": "LandmarksOrHistoricalBuildings",
    "t": [
     "Antigua trampa para lobos, a poca distancia de Lombraña, junto a la pista que va a Pejanda. Es un recinto de muros altos de piedra: se dejaba dentro una oveja como cebo, el lobo saltaba y ya no podía salir. Se ha rehabilitado hace poco."

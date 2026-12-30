@@ -2,6 +2,7 @@
 import type { Datos } from '../datos';
 import type { Malla } from './malla';
 import type { Segmento } from './edificios';
+import { sueloIglesia } from './lugares/iglesia';
 import { detalles } from './detalles';
 import { mallaViario } from './viario';
 import { mallaCalle } from './calle';
@@ -13,7 +14,7 @@ import JUNTAS0 from './rendijas.json';
 const JUNTAS = JUNTAS0 as { ids: string[]; a: number[]; b: number[] }[];
 
 /** Suelos elevados propios del pueblo: se registran antes que nada. */
-export function suelosPropios(_d: Datos) {}
+export function suelosPropios(d: Datos) { sueloIglesia(d); }
 
 let pendiente: (() => void) | null = null;
 /** Cables, farolas, placas y contenedores: se dibujan detrás de las fachadas, para conocer sus huecos. Lo llama mallaMobiliario. */
