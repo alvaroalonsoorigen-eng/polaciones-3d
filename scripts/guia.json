@@ -199,7 +199,7 @@
     ],
     [
      "¿Y la bandera?",
-     "No hemos encontrado ninguna bandera de Polaciones, ni oficial ni antigua."
+     "No he encontrado ninguna bandera de Polaciones, ni oficial ni antigua."
     ]
    ],
    "telas": {
@@ -207,7 +207,7 @@
     "h": "El escudo que usa hoy",
     "t": [
      "Es el que el Ayuntamiento lleva en su web. Tiene cinco piedras hincadas, una mitra con sombrero de obispo y un carro, bajo la corona real.",
-     "No hemos encontrado su aprobación oficial ni un texto que explique sus figuras. Que no aparezca no demuestra que no exista."
+     "No he encontrado su aprobación oficial ni un texto que explique sus figuras. Que no aparezca no demuestra que no exista."
     ],
     "figuras": [
      [
@@ -271,11 +271,11 @@
   ],
   [
    "¿Tiene Polaciones escudo o bandera?",
-   "El Ayuntamiento usa un escudo, pero no hemos encontrado su aprobación oficial. Tampoco hemos encontrado ninguna bandera. Sí se conserva su sello de 1876, con el escudo real, en el Archivo Histórico Nacional."
+   "El Ayuntamiento usa un escudo, pero no he encontrado su aprobación oficial. Tampoco he encontrado ninguna bandera. Sí se conserva su sello de 1876, con el escudo real, en el Archivo Histórico Nacional."
   ],
   [
    "¿Es una web oficial?",
-   "No. Es un proyecto personal hecho con datos abiertos. Las fachadas son una recreación orientativa. La web oficial del Ayuntamiento es www.ayuntamientopolaciones.es."
+   "No. Es un proyecto personal de Álvaro Alonso, hecho con datos abiertos y la ayuda de la inteligencia artificial. Las fachadas son una recreación orientativa. La web oficial del Ayuntamiento es www.ayuntamientopolaciones.es."
   ]
  ],
  "fuentes": [
